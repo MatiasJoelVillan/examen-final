@@ -1,0 +1,77 @@
+body{
+    background: #fff176;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1{
+    color: blue;
+    margin-bottom: 30px;
+}
+
+form{
+    width: 50%;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+label{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+select{
+    width: 80%;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button{
+    background: green;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkgreen;
+}
+
+#resultado{
+    width: 60%;
+    margin: 25px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+    font-size: 18px;
+}
+
+#resultado h2{
+    color: blue;
+}
+
+.boton{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.boton:hover{
+    background: darkgreen;
+}

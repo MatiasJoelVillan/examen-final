@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="../CSS/estilospag4.css">
+<body>
+    
+    <h1>Danzas Típicas de La Paz</h1>
+
+    <form>
+        <label>Seleccione una danza:</label>
+        <select id="danza">
+            <option value="">-- Seleccione --</option>
+            <option value="Morenada">Morenada</option>
+            <option value="Diablada">Diablada</option>
+            <option value="Caporales">Caporales</option>
+            <option value="Tinku">Tinku</option>
+            <option value="Llamerada">Llamerada</option>
+        </select>
+
+        <button type="button" onclick="mostrarDanza()">
+            Mostrar Información
+        </button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <br>
+    <a href="../index.html">Volver al Inicio</a>
+
+    <script src="danzas.js"></script>
+</body>
+</html>

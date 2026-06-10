@@ -1,0 +1,83 @@
+body{
+    background: yellow;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1{
+    text-align: center;
+    color: blue;
+}
+
+.contenedor{
+    display: flex;
+    gap: 20px;
+}
+
+.principal{
+    width: 75%;
+    border: 5px solid black;
+    background: #fff176;
+}
+
+.nombre{
+    padding: 15px;
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+    border-bottom: 3px solid black;
+}
+
+.banner img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 3px solid black;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 15px;
+    border-bottom: 3px solid black;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 2px solid green;
+}
+
+.menu a:hover{
+    background: green;
+    color: white;
+}
+
+.lateral{
+    width: 25%;
+    border: 3px solid black;
+    background: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.lateral h2{
+    color: blue;
+}
+
+.lateral p{
+    color: green;
+    font-size: 22px;
+    font-weight: bold;
+}
